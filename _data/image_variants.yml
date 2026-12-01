@@ -33,6 +33,14 @@
   width: 1200
   height: 630
   variants: [480, 800]
+/assets/img/blog/ai-weekly-body-20261201.webp:
+  width: 1200
+  height: 500
+  variants: [480, 800]
+/assets/img/blog/ai-weekly-cover-20261201.webp:
+  width: 1200
+  height: 630
+  variants: [480, 800]
 /assets/img/blog/ai-weekly-model-economy-body.webp:
   width: 1200
   height: 500
