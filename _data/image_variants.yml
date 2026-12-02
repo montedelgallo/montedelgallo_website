@@ -137,6 +137,14 @@
   width: 1200
   height: 630
   variants: [480, 800]
+/assets/img/blog/github-weekly-body-20261201-480w.webp:
+  width: 480
+  height: 200
+  variants: []
+/assets/img/blog/github-weekly-body-20261201-800w.webp:
+  width: 800
+  height: 334
+  variants: [480]
 /assets/img/blog/github-weekly-body-20261201.webp:
   width: 1200
   height: 500
@@ -262,6 +270,30 @@
   height: 500
   variants: [480, 800]
 /assets/img/blog/seo-geo-weekly-20261201-poisoned-cover.webp:
+  width: 1200
+  height: 630
+  variants: [480, 800]
+/assets/img/blog/seo-geo-weekly-20261202-transparency-body-480w.webp:
+  width: 480
+  height: 200
+  variants: []
+/assets/img/blog/seo-geo-weekly-20261202-transparency-body-800w.webp:
+  width: 800
+  height: 334
+  variants: [480]
+/assets/img/blog/seo-geo-weekly-20261202-transparency-body.webp:
+  width: 1200
+  height: 500
+  variants: [480, 800]
+/assets/img/blog/seo-geo-weekly-20261202-transparency-cover-480w.webp:
+  width: 480
+  height: 252
+  variants: []
+/assets/img/blog/seo-geo-weekly-20261202-transparency-cover-800w.webp:
+  width: 800
+  height: 420
+  variants: [480]
+/assets/img/blog/seo-geo-weekly-20261202-transparency-cover.webp:
   width: 1200
   height: 630
   variants: [480, 800]
