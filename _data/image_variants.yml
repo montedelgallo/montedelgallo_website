@@ -249,6 +249,14 @@
   width: 1200
   height: 630
   variants: [480, 800]
+/assets/img/blog/seo-geo-settimanale-20261209-pulizia-body.webp:
+  width: 1200
+  height: 500
+  variants: [480, 800]
+/assets/img/blog/seo-geo-settimanale-20261209-pulizia-cover.webp:
+  width: 1200
+  height: 630
+  variants: [480, 800]
 /assets/img/blog/seo-geo-weekly-20261104-measurement-body.webp:
   width: 1200
   height: 500
@@ -310,6 +318,14 @@
   height: 420
   variants: [480]
 /assets/img/blog/seo-geo-weekly-20261202-transparency-cover.webp:
+  width: 1200
+  height: 630
+  variants: [480, 800]
+/assets/img/blog/seo-geo-weekly-20261209-cleanup-body.webp:
+  width: 1200
+  height: 500
+  variants: [480, 800]
+/assets/img/blog/seo-geo-weekly-20261209-cleanup-cover.webp:
   width: 1200
   height: 630
   variants: [480, 800]
