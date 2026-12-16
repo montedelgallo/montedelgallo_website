@@ -257,6 +257,14 @@
   width: 1200
   height: 630
   variants: [480, 800]
+/assets/img/blog/seo-geo-settimanale-20261216-classifiche-body.webp:
+  width: 1200
+  height: 500
+  variants: [480, 800]
+/assets/img/blog/seo-geo-settimanale-20261216-classifiche-cover.webp:
+  width: 1200
+  height: 630
+  variants: [480, 800]
 /assets/img/blog/seo-geo-weekly-20261104-measurement-body.webp:
   width: 1200
   height: 500
@@ -326,6 +334,14 @@
   height: 500
   variants: [480, 800]
 /assets/img/blog/seo-geo-weekly-20261209-cleanup-cover.webp:
+  width: 1200
+  height: 630
+  variants: [480, 800]
+/assets/img/blog/seo-geo-weekly-20261216-listicles-body.webp:
+  width: 1200
+  height: 500
+  variants: [480, 800]
+/assets/img/blog/seo-geo-weekly-20261216-listicles-cover.webp:
   width: 1200
   height: 630
   variants: [480, 800]
