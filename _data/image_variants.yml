@@ -9,6 +9,14 @@
   width: 1200
   height: 630
   variants: [480, 800]
+/assets/img/blog/ai-settimanale-20261220-riserva-body.webp:
+  width: 1200
+  height: 500
+  variants: [480, 800]
+/assets/img/blog/ai-settimanale-20261220-riserva-cover.webp:
+  width: 1200
+  height: 630
+  variants: [480, 800]
 /assets/img/blog/ai-weekly-20261108-weights-body.webp:
   width: 1200
   height: 500
@@ -46,6 +54,14 @@
   height: 500
   variants: [480, 800]
 /assets/img/blog/ai-weekly-20261207-deadline-cover.webp:
+  width: 1200
+  height: 630
+  variants: [480, 800]
+/assets/img/blog/ai-weekly-20261220-fallback-body.webp:
+  width: 1200
+  height: 500
+  variants: [480, 800]
+/assets/img/blog/ai-weekly-20261220-fallback-cover.webp:
   width: 1200
   height: 630
   variants: [480, 800]
