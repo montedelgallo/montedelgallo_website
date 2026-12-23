@@ -17,6 +17,8 @@ cover_width: 1200
 cover_height: 630
 ---
 
+**Correction, December 23, 2026:** this post said the December core update had not started. That was wrong. Google later said it started on December 2, and it was complete on December 18. The advice to compare against the first week of December was wrong for the same reason. See [this week's digest](/blog/seo-geo-weekly-20261223-contract/).
+
 **Covering: December 9 to 16, 2026.** Google updated the document its raters use to judge search quality, and fake dates are now in it by name. Two new sets of numbers extend a trend from October: self-ranked "best of" lists are losing citations in Google's AI Overviews. Bing opened a temporary AI grounding setting, with a deadline in March. The December core update, meanwhile, has still not started. The GEO repositories I follow had no commits on their default branches in this window. Their latest are from October (GEO-Bench), August (the benchmarks repository), June (the GEO research hub) and April (the awesome-GEO list). This week's open resource is Google's rater guidelines PDF, which anyone can read.
 
 ## The December core update has still not started

@@ -17,6 +17,8 @@ cover_width: 1200
 cover_height: 630
 ---
 
+**Correzione, 23 dicembre 2026:** questo articolo diceva che il core update di dicembre non era partito. Era sbagliato. Google ha poi detto che è partito il 2 dicembre, ed è stato completato il 18 dicembre. Per lo stesso motivo era sbagliato anche il consiglio di confrontarlo con la prima settimana di dicembre. Vedi [il digest di questa settimana](/articoli/seo-geo-settimanale-20261223-contratto/).
+
 **Periodo coperto: dal 9 al 16 dicembre 2026.** Google ha aggiornato il documento che i suoi valutatori usano per giudicare la qualità della ricerca, e ora le date false compaiono per nome. Due nuove serie di numeri proseguono una tendenza di ottobre: le liste "migliori X" in cui un'azienda si mette in classifica da sola perdono citazioni in AI Overviews di Google. Bing ha aperto un'impostazione temporanea sul grounding IA, con una scadenza a marzo. Il core update di dicembre, intanto, non è ancora partito. I repository GEO che seguo non hanno commit sui loro branch principali in questa finestra. Gli ultimi risalgono a ottobre (GEO-Bench), agosto (il repository benchmarks), giugno (il GEO research hub) e aprile (la lista awesome-GEO). La risorsa aperta di questa settimana è il PDF delle linee guida dei rater di Google, che chiunque può leggere. Le citazioni dall'inglese sono tradotte da noi. Questo articolo esce anche in <a {% static_href %}href="https://montedelgallo.com/blog/seo-geo-weekly-20261216-listicles/"{% endstatic_href %}>versione inglese</a>.
 
 ## Il core update di dicembre non è ancora partito
