@@ -337,6 +337,14 @@
   width: 1200
   height: 630
   variants: [480, 800]
+/assets/img/blog/seo-geo-settimanale-20261230-visibilita-body.webp:
+  width: 1200
+  height: 500
+  variants: [480, 800]
+/assets/img/blog/seo-geo-settimanale-20261230-visibilita-cover.webp:
+  width: 1200
+  height: 630
+  variants: [480, 800]
 /assets/img/blog/seo-geo-weekly-20261104-measurement-body.webp:
   width: 1200
   height: 500
@@ -422,6 +430,14 @@
   height: 500
   variants: [480, 800]
 /assets/img/blog/seo-geo-weekly-20261223-contract-cover.webp:
+  width: 1200
+  height: 630
+  variants: [480, 800]
+/assets/img/blog/seo-geo-weekly-20261230-visibility-body.webp:
+  width: 1200
+  height: 500
+  variants: [480, 800]
+/assets/img/blog/seo-geo-weekly-20261230-visibility-cover.webp:
   width: 1200
   height: 630
   variants: [480, 800]
